@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- LEARNING SUITE: one test class per Selenium concept (locators, waits, alerts, iframes ...) -->
+<suite name="Selenium Learning Suite">
+  <listeners>
+    <listener class-name="com.ameya.framework.listeners.TestListener"/>
+  </listeners>
+  <test name="Selenium Learning Demos">
+    <packages>
+      <package name="com.ameya.tests.learning"/>
+    </packages>
+  </test>
+</suite>
